@@ -4,3 +4,5 @@
 nav .brand{display:inline-flex;align-items:center;gap:12px}.brand-icon{display:block;width:40px;height:40px;border-radius:10px;object-fit:contain;flex-shrink:0}
 
 nav .brand{display:inline-flex;align-items:center;gap:12px}.brand-icon{display:block;width:40px;height:40px;border-radius:10px;object-fit:contain;flex-shrink:0}
+
+.launch details{border-bottom:1px solid var(--border);padding:16px 0}.launch summary{cursor:pointer;font-weight:650}.launch summary:focus-visible{outline:3px solid var(--blue);outline-offset:4px}.launch details p{margin:12px 0 0}
